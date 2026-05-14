@@ -1,0 +1,257 @@
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-05-14T06:08:04.466Z"}
+{"context":"InstanceLoader","level":"info","message":"DatabaseModule dependencies initialized","timestamp":"2026-05-14T06:08:04.523Z"}
+{"context":"InstanceLoader","level":"info","message":"PassportModule dependencies initialized","timestamp":"2026-05-14T06:08:04.523Z"}
+{"context":"InstanceLoader","level":"info","message":"MockBankModule dependencies initialized","timestamp":"2026-05-14T06:08:04.524Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-05-14T06:08:04.525Z"}
+{"context":"InstanceLoader","level":"info","message":"ThrottlerModule dependencies initialized","timestamp":"2026-05-14T06:08:04.525Z"}
+{"context":"InstanceLoader","level":"info","message":"DiscoveryModule dependencies initialized","timestamp":"2026-05-14T06:08:04.526Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-05-14T06:08:04.531Z"}
+{"context":"InstanceLoader","level":"info","message":"MetricsModule dependencies initialized","timestamp":"2026-05-14T06:08:04.532Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-05-14T06:08:04.533Z"}
+{"context":"InstanceLoader","level":"info","message":"RedisModule dependencies initialized","timestamp":"2026-05-14T06:08:04.535Z"}
+{"context":"InstanceLoader","level":"info","message":"CommonModule dependencies initialized","timestamp":"2026-05-14T06:08:04.536Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:08:04.536Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:08:04.537Z"}
+{"context":"InstanceLoader","level":"info","message":"JwtModule dependencies initialized","timestamp":"2026-05-14T06:08:04.543Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:08:04.548Z"}
+{"context":"InstanceLoader","level":"info","message":"UsersModule dependencies initialized","timestamp":"2026-05-14T06:08:04.549Z"}
+{"context":"InstanceLoader","level":"info","message":"TransactionsModule dependencies initialized","timestamp":"2026-05-14T06:08:04.549Z"}
+{"context":"InstanceLoader","level":"info","message":"RetryEngineModule dependencies initialized","timestamp":"2026-05-14T06:08:04.550Z"}
+{"context":"InstanceLoader","level":"info","message":"CardsModule dependencies initialized","timestamp":"2026-05-14T06:08:04.550Z"}
+{"context":"InstanceLoader","level":"info","message":"AuthModule dependencies initialized","timestamp":"2026-05-14T06:08:04.551Z"}
+{"context":"InstanceLoader","level":"info","message":"PaymentsModule dependencies initialized","timestamp":"2026-05-14T06:08:04.552Z"}
+{"context":"RoutesResolver","level":"info","message":"AppController {/}:","timestamp":"2026-05-14T06:08:04.729Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/, GET} route","timestamp":"2026-05-14T06:08:04.734Z"}
+{"context":"RoutesResolver","level":"info","message":"AuthController {/auth}:","timestamp":"2026-05-14T06:08:04.736Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/register, POST} route","timestamp":"2026-05-14T06:08:04.737Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/login, POST} route","timestamp":"2026-05-14T06:08:04.738Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/refresh, POST} route","timestamp":"2026-05-14T06:08:04.739Z"}
+{"context":"RoutesResolver","level":"info","message":"UsersController {/users}:","timestamp":"2026-05-14T06:08:04.739Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/users/profile, GET} route","timestamp":"2026-05-14T06:08:04.740Z"}
+{"context":"RoutesResolver","level":"info","message":"CardsController {/cards}:","timestamp":"2026-05-14T06:08:04.740Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/cards, POST} route","timestamp":"2026-05-14T06:08:04.741Z"}
+{"context":"RoutesResolver","level":"info","message":"PaymentsController {/payments}:","timestamp":"2026-05-14T06:08:04.741Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/payments/process, POST} route","timestamp":"2026-05-14T06:08:04.742Z"}
+{"context":"RoutesResolver","level":"info","message":"TransactionsController {/transactions}:","timestamp":"2026-05-14T06:08:04.742Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions, GET} route","timestamp":"2026-05-14T06:08:04.743Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions/:id, GET} route","timestamp":"2026-05-14T06:08:04.745Z"}
+{"context":"RoutesResolver","level":"info","message":"MetricsController {/metrics}:","timestamp":"2026-05-14T06:08:04.745Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/metrics, GET} route","timestamp":"2026-05-14T06:08:04.746Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-05-14T06:08:04.880Z"}
+{"context":"HTTP","level":"info","message":"[e1de2ae8-ec18-409e-b17c-8a7de5fafd94] GET /metrics - User: anonymous - Duration: 6ms - Status: Success","timestamp":"2026-05-14T06:08:18.593Z"}
+{"context":"HTTP","level":"info","message":"[b4f501de-9c81-41be-abb9-9e94ce0d8b93] GET /metrics - User: anonymous - Duration: 1ms - Status: Success","timestamp":"2026-05-14T06:08:48.867Z"}
+{"context":"HTTP","level":"info","message":"[4241c7c4-3543-4867-b8cd-b9e13a5e991b] GET /metrics - User: anonymous - Duration: 1ms - Status: Success","timestamp":"2026-05-14T06:09:04.152Z"}
+{"context":"AllExceptionsFilter","level":"error","message":"[undefined] POST /auth/register - Status: 400 - Error: {\"message\":\"Expected property name or '}' in JSON at position 1 (line 1 column 2)\",\"error\":\"Bad Request\",\"statusCode\":400}","stack":["BadRequestException: Expected property name or '}' in JSON at position 1 (line 1 column 2)\n    at RoutesResolver.mapExternalException (E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\routes-resolver.js:100:24)\n    at callback (E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\routes-resolver.js:86:24)\n    at E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\router-proxy.js:21:23\n    at Layer.handleError (E:\\ITCODE\\Payments\\node_modules\\router\\lib\\layer.js:116:17)\n    at trimPrefix (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:340:13)\n    at E:\\ITCODE\\Payments\\node_modules\\router\\index.js:297:9\n    at processParams (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:582:12)\n    at next (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:291:5)\n    at Layer.handleError (E:\\ITCODE\\Payments\\node_modules\\router\\lib\\layer.js:111:12)\n    at trimPrefix (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:340:13)"],"timestamp":"2026-05-14T06:10:10.858Z"}
+{"context":"AllExceptionsFilter","level":"error","message":"[undefined] POST /auth/login - Status: 400 - Error: {\"message\":\"Expected property name or '}' in JSON at position 1 (line 1 column 2)\",\"error\":\"Bad Request\",\"statusCode\":400}","stack":["BadRequestException: Expected property name or '}' in JSON at position 1 (line 1 column 2)\n    at RoutesResolver.mapExternalException (E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\routes-resolver.js:100:24)\n    at callback (E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\routes-resolver.js:86:24)\n    at E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\router-proxy.js:21:23\n    at Layer.handleError (E:\\ITCODE\\Payments\\node_modules\\router\\lib\\layer.js:116:17)\n    at trimPrefix (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:340:13)\n    at E:\\ITCODE\\Payments\\node_modules\\router\\index.js:297:9\n    at processParams (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:582:12)\n    at next (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:291:5)\n    at Layer.handleError (E:\\ITCODE\\Payments\\node_modules\\router\\lib\\layer.js:111:12)\n    at trimPrefix (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:340:13)"],"timestamp":"2026-05-14T06:10:23.912Z"}
+{"context":"HTTP","level":"error","message":"[1c29ac5e-8d40-4a1c-9386-b1df57135d10] POST /auth/login - User: anonymous - Duration: 103ms - Status: Error - Message: Invalid credentials","stack":[null],"timestamp":"2026-05-14T06:10:33.941Z"}
+{"context":"AllExceptionsFilter","level":"error","message":"[1c29ac5e-8d40-4a1c-9386-b1df57135d10] POST /auth/login - Status: 401 - Error: {\"message\":\"Invalid credentials\",\"error\":\"Unauthorized\",\"statusCode\":401}","stack":["UnauthorizedException: Invalid credentials\n    at AuthService.login (E:\\ITCODE\\Payments\\src\\modules\\auth\\auth.service.ts:34:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"],"timestamp":"2026-05-14T06:10:33.943Z"}
+{"context":"HTTP","level":"info","message":"[794d2b5f-6ecc-4f5f-9e49-080617562057] POST /auth/register - User: anonymous - Duration: 122ms - Status: Success","timestamp":"2026-05-14T06:10:42.583Z"}
+{"context":"HTTP","level":"info","message":"[b6c8577b-492c-4fd1-aa00-1934bfc671e4] POST /cards - User: 7c92fbb4-df81-489c-bb37-e70fdb6cd935 - Duration: 20ms - Status: Success","timestamp":"2026-05-14T06:10:52.631Z"}
+{"context":"HTTP","level":"info","message":"[86d8c37e-7595-4675-b73e-18610c9782ce] POST /payments/process - User: 7c92fbb4-df81-489c-bb37-e70fdb6cd935 - Duration: 2840ms - Status: Success","timestamp":"2026-05-14T06:11:05.518Z"}
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-05-14T06:13:01.403Z"}
+{"context":"InstanceLoader","level":"info","message":"DatabaseModule dependencies initialized","timestamp":"2026-05-14T06:13:01.434Z"}
+{"context":"InstanceLoader","level":"info","message":"PassportModule dependencies initialized","timestamp":"2026-05-14T06:13:01.435Z"}
+{"context":"InstanceLoader","level":"info","message":"MockBankModule dependencies initialized","timestamp":"2026-05-14T06:13:01.435Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-05-14T06:13:01.436Z"}
+{"context":"InstanceLoader","level":"info","message":"ThrottlerModule dependencies initialized","timestamp":"2026-05-14T06:13:01.437Z"}
+{"context":"InstanceLoader","level":"info","message":"DiscoveryModule dependencies initialized","timestamp":"2026-05-14T06:13:01.438Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-05-14T06:13:01.443Z"}
+{"context":"InstanceLoader","level":"info","message":"MetricsModule dependencies initialized","timestamp":"2026-05-14T06:13:01.443Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-05-14T06:13:01.444Z"}
+{"context":"InstanceLoader","level":"info","message":"RedisModule dependencies initialized","timestamp":"2026-05-14T06:13:01.446Z"}
+{"context":"InstanceLoader","level":"info","message":"CommonModule dependencies initialized","timestamp":"2026-05-14T06:13:01.446Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:13:01.447Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:13:01.448Z"}
+{"context":"InstanceLoader","level":"info","message":"JwtModule dependencies initialized","timestamp":"2026-05-14T06:13:01.453Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:13:01.458Z"}
+{"context":"InstanceLoader","level":"info","message":"UsersModule dependencies initialized","timestamp":"2026-05-14T06:13:01.459Z"}
+{"context":"InstanceLoader","level":"info","message":"TransactionsModule dependencies initialized","timestamp":"2026-05-14T06:13:01.460Z"}
+{"context":"InstanceLoader","level":"info","message":"RetryEngineModule dependencies initialized","timestamp":"2026-05-14T06:13:01.461Z"}
+{"context":"InstanceLoader","level":"info","message":"CardsModule dependencies initialized","timestamp":"2026-05-14T06:13:01.462Z"}
+{"context":"InstanceLoader","level":"info","message":"AuthModule dependencies initialized","timestamp":"2026-05-14T06:13:01.464Z"}
+{"context":"InstanceLoader","level":"info","message":"PaymentsModule dependencies initialized","timestamp":"2026-05-14T06:13:01.464Z"}
+{"context":"RoutesResolver","level":"info","message":"AppController {/}:","timestamp":"2026-05-14T06:13:01.583Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/, GET} route","timestamp":"2026-05-14T06:13:01.587Z"}
+{"context":"RoutesResolver","level":"info","message":"AuthController {/auth}:","timestamp":"2026-05-14T06:13:01.587Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/register, POST} route","timestamp":"2026-05-14T06:13:01.589Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/login, POST} route","timestamp":"2026-05-14T06:13:01.589Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/refresh, POST} route","timestamp":"2026-05-14T06:13:01.590Z"}
+{"context":"RoutesResolver","level":"info","message":"UsersController {/users}:","timestamp":"2026-05-14T06:13:01.591Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/users/profile, GET} route","timestamp":"2026-05-14T06:13:01.591Z"}
+{"context":"RoutesResolver","level":"info","message":"CardsController {/cards}:","timestamp":"2026-05-14T06:13:01.592Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/cards, POST} route","timestamp":"2026-05-14T06:13:01.592Z"}
+{"context":"RoutesResolver","level":"info","message":"PaymentsController {/payments}:","timestamp":"2026-05-14T06:13:01.593Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/payments/process, POST} route","timestamp":"2026-05-14T06:13:01.593Z"}
+{"context":"RoutesResolver","level":"info","message":"TransactionsController {/transactions}:","timestamp":"2026-05-14T06:13:01.594Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions, GET} route","timestamp":"2026-05-14T06:13:01.595Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions/:id, GET} route","timestamp":"2026-05-14T06:13:01.596Z"}
+{"context":"RoutesResolver","level":"info","message":"MetricsController {/metrics}:","timestamp":"2026-05-14T06:13:01.597Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/metrics, GET} route","timestamp":"2026-05-14T06:13:01.598Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-05-14T06:13:01.722Z"}
+{"context":"HTTP","level":"info","message":"[c244b30d-5f62-4138-adab-ce49c38c589b] GET / - User: anonymous - Duration: 5ms - Status: Success","timestamp":"2026-05-14T06:13:07.744Z"}
+{"context":"AllExceptionsFilter","level":"error","message":"[00b27a32-77f6-4db9-9b9f-32e82b9455f8] GET /favicon.ico - Status: 404 - Error: {\"message\":\"Cannot GET /favicon.ico\",\"error\":\"Not Found\",\"statusCode\":404}","stack":["NotFoundException: Cannot GET /favicon.ico\n    at callback (E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\routes-resolver.js:77:19)\n    at E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\router-proxy.js:9:23\n    at Layer.handleRequest (E:\\ITCODE\\Payments\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:342:13)\n    at E:\\ITCODE\\Payments\\node_modules\\router\\index.js:297:9\n    at processParams (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:582:12)\n    at next (E:\\ITCODE\\Payments\\node_modules\\router\\index.js:291:5)\n    at CorrelationIdMiddleware.use (E:\\ITCODE\\Payments\\src\\common\\middleware\\correlation-id.middleware.ts:12:5)\n    at E:\\ITCODE\\Payments\\node_modules\\@nestjs\\core\\router\\router-proxy.js:9:23\n    at Layer.handleRequest (E:\\ITCODE\\Payments\\node_modules\\router\\lib\\layer.js:152:17)"],"timestamp":"2026-05-14T06:13:07.870Z"}
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-05-14T06:14:26.291Z"}
+{"context":"InstanceLoader","level":"info","message":"DatabaseModule dependencies initialized","timestamp":"2026-05-14T06:14:26.353Z"}
+{"context":"InstanceLoader","level":"info","message":"PassportModule dependencies initialized","timestamp":"2026-05-14T06:14:26.354Z"}
+{"context":"InstanceLoader","level":"info","message":"MockBankModule dependencies initialized","timestamp":"2026-05-14T06:14:26.354Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-05-14T06:14:26.356Z"}
+{"context":"InstanceLoader","level":"info","message":"ThrottlerModule dependencies initialized","timestamp":"2026-05-14T06:14:26.356Z"}
+{"context":"InstanceLoader","level":"info","message":"DiscoveryModule dependencies initialized","timestamp":"2026-05-14T06:14:26.357Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-05-14T06:14:26.363Z"}
+{"context":"InstanceLoader","level":"info","message":"MetricsModule dependencies initialized","timestamp":"2026-05-14T06:14:26.364Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-05-14T06:14:26.365Z"}
+{"context":"InstanceLoader","level":"info","message":"RedisModule dependencies initialized","timestamp":"2026-05-14T06:14:26.367Z"}
+{"context":"InstanceLoader","level":"info","message":"CommonModule dependencies initialized","timestamp":"2026-05-14T06:14:26.367Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:14:26.367Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:14:26.368Z"}
+{"context":"InstanceLoader","level":"info","message":"JwtModule dependencies initialized","timestamp":"2026-05-14T06:14:26.368Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:14:26.373Z"}
+{"context":"InstanceLoader","level":"info","message":"UsersModule dependencies initialized","timestamp":"2026-05-14T06:14:26.375Z"}
+{"context":"InstanceLoader","level":"info","message":"TransactionsModule dependencies initialized","timestamp":"2026-05-14T06:14:26.375Z"}
+{"context":"InstanceLoader","level":"info","message":"RetryEngineModule dependencies initialized","timestamp":"2026-05-14T06:14:26.378Z"}
+{"context":"InstanceLoader","level":"info","message":"CardsModule dependencies initialized","timestamp":"2026-05-14T06:14:26.379Z"}
+{"context":"InstanceLoader","level":"info","message":"AuthModule dependencies initialized","timestamp":"2026-05-14T06:14:26.380Z"}
+{"context":"InstanceLoader","level":"info","message":"PaymentsModule dependencies initialized","timestamp":"2026-05-14T06:14:26.381Z"}
+{"context":"RoutesResolver","level":"info","message":"AppController {/}:","timestamp":"2026-05-14T06:14:26.516Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/, GET} route","timestamp":"2026-05-14T06:14:26.519Z"}
+{"context":"RoutesResolver","level":"info","message":"AuthController {/auth}:","timestamp":"2026-05-14T06:14:26.520Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/register, POST} route","timestamp":"2026-05-14T06:14:26.521Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/login, POST} route","timestamp":"2026-05-14T06:14:26.522Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/refresh, POST} route","timestamp":"2026-05-14T06:14:26.523Z"}
+{"context":"RoutesResolver","level":"info","message":"UsersController {/users}:","timestamp":"2026-05-14T06:14:26.523Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/users/profile, GET} route","timestamp":"2026-05-14T06:14:26.524Z"}
+{"context":"RoutesResolver","level":"info","message":"CardsController {/cards}:","timestamp":"2026-05-14T06:14:26.525Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/cards, POST} route","timestamp":"2026-05-14T06:14:26.526Z"}
+{"context":"RoutesResolver","level":"info","message":"PaymentsController {/payments}:","timestamp":"2026-05-14T06:14:26.527Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/payments/process, POST} route","timestamp":"2026-05-14T06:14:26.528Z"}
+{"context":"RoutesResolver","level":"info","message":"TransactionsController {/transactions}:","timestamp":"2026-05-14T06:14:26.529Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions, GET} route","timestamp":"2026-05-14T06:14:26.530Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions/:id, GET} route","timestamp":"2026-05-14T06:14:26.531Z"}
+{"context":"RoutesResolver","level":"info","message":"MetricsController {/metrics}:","timestamp":"2026-05-14T06:14:26.532Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/metrics, GET} route","timestamp":"2026-05-14T06:14:26.532Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-05-14T06:14:26.670Z"}
+{"context":"HTTP","level":"info","message":"[754e1f76-c271-424b-baac-741b60cfe605] GET / - User: anonymous - Duration: 5ms - Status: Success","timestamp":"2026-05-14T06:14:34.089Z"}
+{"context":"HTTP","level":"info","message":"[a72e2415-594a-4359-9ec0-facd749201a8] GET /metrics - User: anonymous - Duration: 5ms - Status: Success","timestamp":"2026-05-14T06:14:38.812Z"}
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-05-14T06:49:36.958Z"}
+{"context":"InstanceLoader","level":"info","message":"DatabaseModule dependencies initialized","timestamp":"2026-05-14T06:49:36.985Z"}
+{"context":"InstanceLoader","level":"info","message":"PassportModule dependencies initialized","timestamp":"2026-05-14T06:49:36.985Z"}
+{"context":"InstanceLoader","level":"info","message":"MockBankModule dependencies initialized","timestamp":"2026-05-14T06:49:36.986Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-05-14T06:49:36.987Z"}
+{"context":"InstanceLoader","level":"info","message":"ThrottlerModule dependencies initialized","timestamp":"2026-05-14T06:49:36.988Z"}
+{"context":"InstanceLoader","level":"info","message":"DiscoveryModule dependencies initialized","timestamp":"2026-05-14T06:49:36.989Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-05-14T06:49:36.993Z"}
+{"context":"InstanceLoader","level":"info","message":"MetricsModule dependencies initialized","timestamp":"2026-05-14T06:49:36.994Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-05-14T06:49:36.996Z"}
+{"context":"InstanceLoader","level":"info","message":"RedisModule dependencies initialized","timestamp":"2026-05-14T06:49:36.999Z"}
+{"context":"InstanceLoader","level":"info","message":"CommonModule dependencies initialized","timestamp":"2026-05-14T06:49:37.000Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:49:37.001Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:49:37.002Z"}
+{"context":"InstanceLoader","level":"info","message":"JwtModule dependencies initialized","timestamp":"2026-05-14T06:49:37.004Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T06:49:37.015Z"}
+{"context":"InstanceLoader","level":"info","message":"UsersModule dependencies initialized","timestamp":"2026-05-14T06:49:37.017Z"}
+{"context":"InstanceLoader","level":"info","message":"TransactionsModule dependencies initialized","timestamp":"2026-05-14T06:49:37.017Z"}
+{"context":"InstanceLoader","level":"info","message":"RetryEngineModule dependencies initialized","timestamp":"2026-05-14T06:49:37.023Z"}
+{"context":"InstanceLoader","level":"info","message":"CardsModule dependencies initialized","timestamp":"2026-05-14T06:49:37.023Z"}
+{"context":"InstanceLoader","level":"info","message":"AuthModule dependencies initialized","timestamp":"2026-05-14T06:49:37.024Z"}
+{"context":"InstanceLoader","level":"info","message":"PaymentsModule dependencies initialized","timestamp":"2026-05-14T06:49:37.025Z"}
+{"context":"RoutesResolver","level":"info","message":"AppController {/}:","timestamp":"2026-05-14T06:49:37.123Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/, GET} route","timestamp":"2026-05-14T06:49:37.126Z"}
+{"context":"RoutesResolver","level":"info","message":"AuthController {/auth}:","timestamp":"2026-05-14T06:49:37.126Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/register, POST} route","timestamp":"2026-05-14T06:49:37.128Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/login, POST} route","timestamp":"2026-05-14T06:49:37.129Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/refresh, POST} route","timestamp":"2026-05-14T06:49:37.130Z"}
+{"context":"RoutesResolver","level":"info","message":"UsersController {/users}:","timestamp":"2026-05-14T06:49:37.130Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/users/profile, GET} route","timestamp":"2026-05-14T06:49:37.131Z"}
+{"context":"RoutesResolver","level":"info","message":"CardsController {/cards}:","timestamp":"2026-05-14T06:49:37.131Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/cards, POST} route","timestamp":"2026-05-14T06:49:37.132Z"}
+{"context":"RoutesResolver","level":"info","message":"PaymentsController {/payments}:","timestamp":"2026-05-14T06:49:37.133Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/payments/process, POST} route","timestamp":"2026-05-14T06:49:37.133Z"}
+{"context":"RoutesResolver","level":"info","message":"TransactionsController {/transactions}:","timestamp":"2026-05-14T06:49:37.133Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions, GET} route","timestamp":"2026-05-14T06:49:37.134Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions/:id, GET} route","timestamp":"2026-05-14T06:49:37.135Z"}
+{"context":"RoutesResolver","level":"info","message":"MetricsController {/metrics}:","timestamp":"2026-05-14T06:49:37.135Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/metrics, GET} route","timestamp":"2026-05-14T06:49:37.136Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-05-14T06:49:37.244Z"}
+{"context":"HTTP","level":"info","message":"[17421f26-c7c5-403f-b7e6-585eaf6bae79] GET / - User: anonymous - Duration: 2ms - Status: Success","timestamp":"2026-05-14T06:49:41.575Z"}
+{"context":"HTTP","level":"info","message":"[aa154218-b705-4d4e-a366-a175df454ea1] GET /metrics - User: anonymous - Duration: 4ms - Status: Success","timestamp":"2026-05-14T06:49:49.065Z"}
+{"context":"AllExceptionsFilter","level":"warn","message":"[8f2f3d3b-735b-4107-90f6-264ff4db1da6] GET //api/docs - Status: 404 - Error: {\"message\":\"Cannot GET //api/docs\",\"error\":\"Not Found\",\"statusCode\":404}","timestamp":"2026-05-14T06:50:04.102Z"}
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-05-14T09:26:44.601Z"}
+{"context":"InstanceLoader","level":"info","message":"DatabaseModule dependencies initialized","timestamp":"2026-05-14T09:26:44.689Z"}
+{"context":"InstanceLoader","level":"info","message":"PassportModule dependencies initialized","timestamp":"2026-05-14T09:26:44.690Z"}
+{"context":"InstanceLoader","level":"info","message":"MockBankModule dependencies initialized","timestamp":"2026-05-14T09:26:44.691Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-05-14T09:26:44.693Z"}
+{"context":"InstanceLoader","level":"info","message":"ThrottlerModule dependencies initialized","timestamp":"2026-05-14T09:26:44.694Z"}
+{"context":"InstanceLoader","level":"info","message":"DiscoveryModule dependencies initialized","timestamp":"2026-05-14T09:26:44.695Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-05-14T09:26:44.708Z"}
+{"context":"InstanceLoader","level":"info","message":"MetricsModule dependencies initialized","timestamp":"2026-05-14T09:26:44.709Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-05-14T09:26:44.710Z"}
+{"context":"InstanceLoader","level":"info","message":"RedisModule dependencies initialized","timestamp":"2026-05-14T09:26:44.713Z"}
+{"context":"InstanceLoader","level":"info","message":"CommonModule dependencies initialized","timestamp":"2026-05-14T09:26:44.714Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T09:26:44.714Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T09:26:44.715Z"}
+{"context":"InstanceLoader","level":"info","message":"JwtModule dependencies initialized","timestamp":"2026-05-14T09:26:44.717Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T09:26:44.728Z"}
+{"context":"InstanceLoader","level":"info","message":"UsersModule dependencies initialized","timestamp":"2026-05-14T09:26:44.733Z"}
+{"context":"InstanceLoader","level":"info","message":"TransactionsModule dependencies initialized","timestamp":"2026-05-14T09:26:44.734Z"}
+{"context":"InstanceLoader","level":"info","message":"RetryEngineModule dependencies initialized","timestamp":"2026-05-14T09:26:44.735Z"}
+{"context":"InstanceLoader","level":"info","message":"CardsModule dependencies initialized","timestamp":"2026-05-14T09:26:44.737Z"}
+{"context":"InstanceLoader","level":"info","message":"AuthModule dependencies initialized","timestamp":"2026-05-14T09:26:44.739Z"}
+{"context":"InstanceLoader","level":"info","message":"PaymentsModule dependencies initialized","timestamp":"2026-05-14T09:26:44.741Z"}
+{"context":"RoutesResolver","level":"info","message":"AppController {/}:","timestamp":"2026-05-14T09:26:45.044Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/, GET} route","timestamp":"2026-05-14T09:26:45.048Z"}
+{"context":"RoutesResolver","level":"info","message":"AuthController {/auth}:","timestamp":"2026-05-14T09:26:45.049Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/register, POST} route","timestamp":"2026-05-14T09:26:45.051Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/login, POST} route","timestamp":"2026-05-14T09:26:45.052Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/refresh, POST} route","timestamp":"2026-05-14T09:26:45.054Z"}
+{"context":"RoutesResolver","level":"info","message":"UsersController {/users}:","timestamp":"2026-05-14T09:26:45.055Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/users/profile, GET} route","timestamp":"2026-05-14T09:26:45.056Z"}
+{"context":"RoutesResolver","level":"info","message":"CardsController {/cards}:","timestamp":"2026-05-14T09:26:45.056Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/cards, POST} route","timestamp":"2026-05-14T09:26:45.058Z"}
+{"context":"RoutesResolver","level":"info","message":"PaymentsController {/payments}:","timestamp":"2026-05-14T09:26:45.058Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/payments/process, POST} route","timestamp":"2026-05-14T09:26:45.060Z"}
+{"context":"RoutesResolver","level":"info","message":"TransactionsController {/transactions}:","timestamp":"2026-05-14T09:26:45.061Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions, GET} route","timestamp":"2026-05-14T09:26:45.063Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions/:id, GET} route","timestamp":"2026-05-14T09:26:45.066Z"}
+{"context":"RoutesResolver","level":"info","message":"MetricsController {/metrics}:","timestamp":"2026-05-14T09:26:45.067Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/metrics, GET} route","timestamp":"2026-05-14T09:26:45.069Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-05-14T09:26:45.248Z"}
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2026-05-14T11:35:48.038Z"}
+{"context":"InstanceLoader","level":"info","message":"DatabaseModule dependencies initialized","timestamp":"2026-05-14T11:35:48.118Z"}
+{"context":"InstanceLoader","level":"info","message":"PassportModule dependencies initialized","timestamp":"2026-05-14T11:35:48.120Z"}
+{"context":"InstanceLoader","level":"info","message":"MockBankModule dependencies initialized","timestamp":"2026-05-14T11:35:48.124Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigHostModule dependencies initialized","timestamp":"2026-05-14T11:35:48.126Z"}
+{"context":"InstanceLoader","level":"info","message":"ThrottlerModule dependencies initialized","timestamp":"2026-05-14T11:35:48.127Z"}
+{"context":"InstanceLoader","level":"info","message":"DiscoveryModule dependencies initialized","timestamp":"2026-05-14T11:35:48.129Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2026-05-14T11:35:48.137Z"}
+{"context":"InstanceLoader","level":"info","message":"MetricsModule dependencies initialized","timestamp":"2026-05-14T11:35:48.139Z"}
+{"context":"InstanceLoader","level":"info","message":"ConfigModule dependencies initialized","timestamp":"2026-05-14T11:35:48.142Z"}
+{"context":"InstanceLoader","level":"info","message":"RedisModule dependencies initialized","timestamp":"2026-05-14T11:35:48.145Z"}
+{"context":"InstanceLoader","level":"info","message":"CommonModule dependencies initialized","timestamp":"2026-05-14T11:35:48.146Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T11:35:48.147Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T11:35:48.148Z"}
+{"context":"InstanceLoader","level":"info","message":"JwtModule dependencies initialized","timestamp":"2026-05-14T11:35:48.150Z"}
+{"context":"InstanceLoader","level":"info","message":"BullModule dependencies initialized","timestamp":"2026-05-14T11:35:48.161Z"}
+{"context":"InstanceLoader","level":"info","message":"UsersModule dependencies initialized","timestamp":"2026-05-14T11:35:48.163Z"}
+{"context":"InstanceLoader","level":"info","message":"TransactionsModule dependencies initialized","timestamp":"2026-05-14T11:35:48.163Z"}
+{"context":"InstanceLoader","level":"info","message":"RetryEngineModule dependencies initialized","timestamp":"2026-05-14T11:35:48.166Z"}
+{"context":"InstanceLoader","level":"info","message":"CardsModule dependencies initialized","timestamp":"2026-05-14T11:35:48.167Z"}
+{"context":"InstanceLoader","level":"info","message":"AuthModule dependencies initialized","timestamp":"2026-05-14T11:35:48.169Z"}
+{"context":"InstanceLoader","level":"info","message":"PaymentsModule dependencies initialized","timestamp":"2026-05-14T11:35:48.171Z"}
+{"context":"RoutesResolver","level":"info","message":"AppController {/}:","timestamp":"2026-05-14T11:35:48.456Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/, GET} route","timestamp":"2026-05-14T11:35:48.464Z"}
+{"context":"RoutesResolver","level":"info","message":"AuthController {/auth}:","timestamp":"2026-05-14T11:35:48.465Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/register, POST} route","timestamp":"2026-05-14T11:35:48.468Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/login, POST} route","timestamp":"2026-05-14T11:35:48.473Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/auth/refresh, POST} route","timestamp":"2026-05-14T11:35:48.476Z"}
+{"context":"RoutesResolver","level":"info","message":"UsersController {/users}:","timestamp":"2026-05-14T11:35:48.478Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/users/profile, GET} route","timestamp":"2026-05-14T11:35:48.479Z"}
+{"context":"RoutesResolver","level":"info","message":"CardsController {/cards}:","timestamp":"2026-05-14T11:35:48.480Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/cards, POST} route","timestamp":"2026-05-14T11:35:48.482Z"}
+{"context":"RoutesResolver","level":"info","message":"PaymentsController {/payments}:","timestamp":"2026-05-14T11:35:48.483Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/payments/process, POST} route","timestamp":"2026-05-14T11:35:48.485Z"}
+{"context":"RoutesResolver","level":"info","message":"TransactionsController {/transactions}:","timestamp":"2026-05-14T11:35:48.486Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions, GET} route","timestamp":"2026-05-14T11:35:48.489Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/transactions/:id, GET} route","timestamp":"2026-05-14T11:35:48.491Z"}
+{"context":"RoutesResolver","level":"info","message":"MetricsController {/metrics}:","timestamp":"2026-05-14T11:35:48.492Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/metrics, GET} route","timestamp":"2026-05-14T11:35:48.494Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2026-05-14T11:35:48.761Z"}

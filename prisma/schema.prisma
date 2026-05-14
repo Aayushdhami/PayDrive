@@ -1,0 +1,118 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+
+
+datasource db {
+  provider = "postgresql"
+}
+
+
+
+
+enum TransactionStatus {
+  INITIATED
+  PROCESSING
+  AUTHORIZED
+  CAPTURED
+  FAILED
+  RETRYING
+}
+
+model User {
+  id            String   @id @default(uuid())
+  email         String   @unique
+  passwordHash  String
+  name          String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  cards         Card[]
+  transactions  Transaction[]
+
+  @@map("users")
+}
+
+model Card {
+  id            String   @id @default(uuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id])
+  encryptedPan  String
+  maskedPan     String
+  expiryMonth   Int
+  expiryYear    Int
+  cardHolderName String
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  tokens        CardToken[]
+  transactions  Transaction[]
+
+  @@map("cards")
+}
+
+model CardToken {
+  id        String   @id @default(uuid())
+  token     String   @unique
+  cardId    String
+  card      Card     @relation(fields: [cardId], references: [id])
+  createdAt DateTime @default(now())
+  expiresAt DateTime?
+
+  @@map("card_tokens")
+}
+
+model Transaction {
+  id              String            @id @default(uuid())
+  userId          String
+  user            User              @relation(fields: [userId], references: [id])
+  cardId          String?
+  card            Card?             @relation(fields: [cardId], references: [id])
+  amount          Decimal           @db.Decimal(12, 2)
+  currency        String            @default("USD")
+  status          TransactionStatus @default(INITIATED)
+  idempotencyKey  String?           @unique
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  
+  stateHistory    TransactionStateHistory[]
+  retryLogs       RetryLog[]
+
+  @@map("transactions")
+}
+
+model TransactionStateHistory {
+  id            String            @id @default(uuid())
+  transactionId String
+  transaction   Transaction       @relation(fields: [transactionId], references: [id])
+  fromStatus    TransactionStatus?
+  toStatus      TransactionStatus
+  reason        String?
+  createdAt     DateTime          @default(now())
+
+  @@map("transaction_state_history")
+}
+
+model RetryLog {
+  id            String      @id @default(uuid())
+  transactionId String
+  transaction   Transaction @relation(fields: [transactionId], references: [id])
+  attemptNo     Int
+  reason        String?
+  nextRetryAt   DateTime?
+  createdAt     DateTime    @default(now())
+
+  @@map("retry_logs")
+}
+
+model IdempotencyKey {
+  key           String   @id
+  responseBody  Json
+  statusCode    Int
+  createdAt     DateTime @default(now())
+  expiresAt     DateTime
+
+  @@map("idempotency_keys")
+}
